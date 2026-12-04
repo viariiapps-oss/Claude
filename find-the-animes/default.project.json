@@ -1,0 +1,23 @@
+{
+  "name": "FindTheAnimes",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "FindTheAnimes": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "FindTheAnimes": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "FindTheAnimes": {
+          "$path": "src/client"
+        }
+      }
+    }
+  }
+}
